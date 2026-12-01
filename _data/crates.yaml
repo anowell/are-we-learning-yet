@@ -1074,6 +1074,9 @@
 - name: hf-xet
   topics: ["model-plumbing"]
 
+- name: kjarni
+  topics: ["model-runtimes", "edge-inference"]
+
 - name: Kyanite
   repository: https://github.com/KarelPeeters/Kyanite
   topics: ["model-runtimes"]
