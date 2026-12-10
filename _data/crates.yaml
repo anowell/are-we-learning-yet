@@ -309,6 +309,9 @@
 - name: fantoccini
   topics: ["sandboxing"]
 
+- name: forgetless
+  topics: ["agent-memory", "rag-pipelines"]
+
 - name: golem-rust
   # crates.io points at golemcloud/golem-rust, archived by its owner while the crate went on
   # shipping from the golemcloud/golem monorepo. Unpinned, the archived-repo trigger buries it.
