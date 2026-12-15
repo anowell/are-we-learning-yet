@@ -3293,3 +3293,6 @@
 - repository: https://github.com/Equim-chan/Mortal
   license: AGPL-3.0
   topics: ["reinforcement-learning"]
+
+- name: warpfabric-core
+  topics: ["llm-serving", "training-infra", "model-plumbing"]
