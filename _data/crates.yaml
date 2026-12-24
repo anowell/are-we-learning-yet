@@ -1667,6 +1667,9 @@
 - name: rurel
   topics: ["reinforcement-learning"]
 
+- name: rusmlai
+  topics: ["ml-toolkits", "gradient-boosting"]
+
 - name: russcip
   topics: ["optimization"]
 
